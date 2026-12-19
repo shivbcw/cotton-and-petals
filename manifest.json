@@ -1,9 +1,8 @@
 {
   "name": "Cotton and Petals",
-  "version": "1.2.8",
-  "minAppVersion": "",
+  "version": "1.2.9",
+  "minAppVersion": "1.13.0",
   "author": "Shivam S. Bharati",
   "authorUrl": "https://github.com/shivbcw",
-  "fundingUrl": "",
-  "isDesktopOnly": false
+  "fundingUrl": ""
 }
