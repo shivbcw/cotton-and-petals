@@ -6,7 +6,7 @@ Cotton & Petals combines a warm, paper-like reading surface with gentle floral-i
 
 > **Version:** 1.0.0  
 > **Author:** Shivam S. Bharati  
-> **Website:** [linktr.ee/shivam.bharati](https://linktr.ee/shivam.bharati)
+> **Website:** [github.com/shivbcw](https://github.com/shivbcw)
 
 ## Preview
 
@@ -71,4 +71,4 @@ Because this theme incorporates and modifies GPL-3.0-licensed projects, preserve
 
 ---
 
-Made by [Shivam S. Bharati](https://linktr.ee/shivam.bharati).
+Made by [Shivam S. Bharati](https://github.com/shivbcw).
