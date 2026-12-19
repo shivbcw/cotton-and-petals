@@ -10,9 +10,9 @@ Cotton & Petals combines a warm, paper-like reading surface with gentle floral-i
 
 ## Preview
 
-Add your published preview image to `screenshots/preview.png`, then uncomment the following line:
+<!-- Add your published preview image to `screenshots/preview.png`, then uncomment the following line: -->
 
-<!-- ![Cotton & Petals preview](screenshots/preview.png) -->
+![Cotton & Petals preview](screenshots/preview.png)
 
 ## Background and credits
 
