@@ -1,10 +1,10 @@
-# Cotton & Petals
+# Cotton and Petals
 
 A soft, pastel-inspired theme for [Obsidian](https://obsidian.md/), created by **Shivam S. Bharati**.
 
 Cotton & Petals combines a warm, paper-like reading surface with gentle floral-inspired accents. Its visual design uses a muted palette of rose, peach, amber, teal, blue, and violet, with serif typography for a book-like feel. The interface styling carries the palette into the workspace, sidebars, tabs, headings, and other Obsidian elements.
 
-> **Version:** 1.2.8  
+> **Version:** 1.2.10  
 > **Author:** Shivam S. Bharati  
 > **Website:** [github.com/shivbcw](https://github.com/shivbcw)
 
