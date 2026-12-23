@@ -14,6 +14,48 @@ Cotton & Petals combines a warm, paper-like reading surface with gentle floral-i
 
 ![Cotton & Petals preview](screenshots/preview.png)
 
+![Cotton & Petals preview](screenshots/preview2.png)
+
+## ☕ Support This Project
+
+If you enjoy using this theme and find it useful in your daily workflow, consider supporting its development!
+Creating and maintaining this theme takes time, and your support motivates me to keep improving it.
+
+Every contribution, no matter how small, is genuinely appreciated. 
+
+This theme is free and open source. Your contributions help me dedicate more time to improvements, new features, bug fixes, and long-term maintenance.
+
+
+##### Donate:
+
+### 💖 Support Internationally
+###### If you're outside India, you can support me through:
+1.☕ Buy Me a Coffee 👇 (Click Below)
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Support_Me-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white)](https://buymeacoffee.com/shivbcw)
+
+
+
+2.💻 GitHub Sponsors 👇 (Click Below)
+
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub-Sponsor-pink?logo=github)](https://github.com/sponsors/shivbcw)
+<br>
+
+### 🐘 Support from India
+You can also contribute directly through UPI.  
+(Scan the QR in any Payment/UPI App like GPay, PhonePe, Paytm, BHIM, CRED, MobiKwik, etc...)
+
+<img src="assets/upi-qr.png" alt="UPI QR Code" width="200">
+
+Or pay using UPI ID: **shivambharati23@ybl**
+<br>
+
+Thank you for supporting independent open-source development!  
+Your support keeps this project alive and motivates me to make it even better.
+<br>
+<br>
+
+
 ## Background and credits
 
 Cotton & Petals is a modified derivative theme. It builds on ideas and code from these projects:
@@ -71,4 +113,4 @@ Because this theme incorporates and modifies GPL-3.0-licensed projects, preserve
 
 ---
 
-Made by [Shivam S. Bharati](https://github.com/shivbcw).
+Made with ❤️ by [Shivam S. Bharati](https://github.com/shivbcw).
